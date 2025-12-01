@@ -1,0 +1,106 @@
+body{
+        font-family: 'Segoe UI', sans-serif;
+        text-align: center;
+        background-color: #ffe5ec;
+        margin: 0;
+        padding: 0;
+    }
+
+.navbar {
+            background-color: #7f00b2; 
+            padding: 0.5em 0;
+        }
+
+.navbar ul  {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex; 
+                justify-content: center;
+            }
+
+.navbar li  {
+                margin: 0 15px;
+            }
+
+.navbar a   {
+                text-decoration: none;
+                color: white;
+                font-weight: bold;
+                padding: 10px 15px;
+                transition: background-color 0.3s ease;
+                border-radius: 5px;
+            }
+
+
+.navbar a:hover {
+                    background-color: #ff0077; 
+                    color: white;
+                }
+
+.galeria img {
+                transition: transform 0.5s ease, box-shadow 0.5s ease;
+                transform-style: preserve-3d;
+                border-radius: 10px;
+                cursor: pointer;
+            }
+
+.estilo1:hover  {
+                    transform: rotateY(15deg) scale(1.1);
+                    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+                }
+
+form{
+        background-color: #a3568b;
+        padding: 20px;
+        border-radius: 8px;
+        max-width: 500px;
+        margin: auto;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+label   {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #000000;
+        }
+
+input, select   {
+                    width: 100%;
+                    padding: 8px;
+                    margin-top: 5px;
+                    border: 1px solid #53135d;
+                    border-radius: 5px;
+                }
+
+.boton  {
+            background-color: #fb42a8ff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+
+.boton  {
+            display: inline-block;
+            margin: 40px auto;
+            padding: 8px 16px; /* antes: 15px 30px */
+            background-color: #3437dbe0;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 0.9em; /* antes: 1.2em */
+            cursor: pointer;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            text-decoration: none;
+        }
+
+    
+.boton:hover{
+                background-color: #10caf8b0;
+                transform: scale(1.05);
+            }
